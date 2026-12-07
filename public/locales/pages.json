@@ -1,0 +1,25 @@
+{
+  "pages": {
+    "en": {
+      "Alle Artikel liegen über dem Mindestbestand.": "All items are above the minimum stock level.",
+      "Artikelart": "Item type",
+      "Bald nachfüllen": "Restock soon",
+      "Bestand": "Stock",
+      "Bestand erfassen": "Record stock",
+      "Diese Woche": "This week",
+      "Entnahme erfassen": "Record withdrawal",
+      "Entnahme verschoben": "Withdrawal postponed",
+      "Heute entnommen": "Withdrawn today",
+      "Heute haben {0} Material entnommen.": "Today, {0} withdrew material.",
+      "Heute ist noch nichts entnommen worden — das Lager ist ruhig.": "Nothing has been withdrawn today — the warehouse is quiet.",
+      "Knapp": "Low",
+      "Menge": "Quantity",
+      "Verbrauch nach Artikelart": "Consumption by item type",
+      "ist leer — Lagerort": "is empty — storage location",
+      "sind leer — erster Lagerort": "are empty — first storage location",
+      "{0} ist leer und muss nachgefüllt werden.": "{0} is empty and needs to be restocked.",
+      "{0} wird knapp — Zeit zum Nachbestellen.": "{0} is running low — time to reorder."
+    }
+  },
+  "v": 1
+}

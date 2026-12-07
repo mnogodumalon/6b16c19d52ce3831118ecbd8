@@ -1,0 +1,27 @@
+{
+  "entities": {
+    "Mitarbeiter": {
+      "placeholders_set": 3,
+      "defaults_keys": [
+        "aktiv"
+      ],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten ohne Zahlen- oder Datumsfelder, daher keine Formeln; Mitarbeiter sind standardmäßig aktiv."
+    },
+    "Artikel": {
+      "placeholders_set": 6,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Pure master data for articles without prices or date pairs, so no formulas or defaults make sense."
+    },
+    "Entnahmen": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "menge",
+        "zeitpunkt"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da Menge direkt eingegeben wird und die Artikel-Felder (Bestand, Mindestbestand) keinen Preis oder Satz enthalten, der eine Summe ergäbe."
+    }
+  }
+}

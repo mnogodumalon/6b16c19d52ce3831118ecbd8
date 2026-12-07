@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "entnahme",
+      "type": "custom",
+      "entity": "entnahmen",
+      "title": "Entnahme",
+      "published": false,
+      "fields": [
+        "artikel",
+        "mitarbeiter",
+        "menge",
+        "bemerkung"
+      ],
+      "policy": null
+    },
+    {
+      "slug": "artikel-entnehmen",
+      "type": "custom",
+      "entity": "entnahmen",
+      "title": "Artikel entnehmen",
+      "published": false,
+      "fields": [
+        "artikel",
+        "mitarbeiter",
+        "menge",
+        "bemerkung"
+      ],
+      "policy": null
+    }
+  ]
+}
